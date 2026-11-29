@@ -50,7 +50,7 @@ dependencies {
   implementation("org.apache.tomcat.embed:tomcat-embed-core:11.0.29")
 
   implementation("org.springframework.boot:spring-boot-starter-web:4.2.0")
-  implementation("org.springframework:spring-core:7.0.10")
+  implementation("org.springframework:spring-core:7.1.0")
 
   implementation("de.mkammerer:argon2-jvm:2.12")
 
